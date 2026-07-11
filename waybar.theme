@@ -1,0 +1,12 @@
+$HOME/.config/waybar/theme.css|${scrDir}/wbarconfgen.sh
+/* To enable blur please make sure alpha is greater than 0 */
+@define-color bar-bg rgba(0, 0, 0, 0);       /* Bar luar tetap transparan murni agar melayang */
+
+@define-color main-bg #3c3836;               /* Solid Gruvbox Dark (Menghilangkan blur latar belakang) */
+@define-color main-fg #ebdbb2;               /* Warna teks cream terang */
+
+@define-color wb-act-bg #d5c4a1;             /* Hijau solid saat workspace aktif */
+@define-color wb-act-fg #282828;             /* Teks gelap di dalam workspace aktif */
+
+@define-color wb-hvr-bg #504945;             /* Abu-abu solid saat kursor diarahkan ke modul */
+@define-color wb-hvr-fg #fabd2f;
